@@ -1,0 +1,9 @@
+node_modules/
+app/dist/
+dist-test/
+pipeline/.venv/
+pipeline/raw/
+pipeline/build/
+__pycache__/
+*.log
+.claude/
